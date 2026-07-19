@@ -1,0 +1,25 @@
+name: ejpe-40-years-replication
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scikit-learn
+  - pyarrow
+  - matplotlib
+  - seaborn
+  - plotly
+  - beautifulsoup4
+  - lxml
+  - requests
+  - networkx
+  - pip
+  - pip:
+      - bertopic
+      - umap-learn
+      - hdbscan
+      - openai
+      - python-dotenv
+      - python-docx
+

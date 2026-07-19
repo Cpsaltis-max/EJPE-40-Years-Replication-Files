@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite the article and this repository."
+title: "EJPE 40 Years: Replication Materials"
+authors:
+  - family-names: "Psaltis"
+    given-names: "Charis"
+date-released: "TODO"
+version: "0.1.0-draft"
+doi: "TODO: repository DOI, e.g. Zenodo DOI after public archive"
+url: "TODO: public GitHub repository URL"
+preferred-citation:
+  type: article
+  title: "TODO: final manuscript title"
+  authors:
+    - family-names: "Psaltis"
+      given-names: "Charis"
+  journal: "European Journal of Psychology of Education"
+  year: "TODO"
+  doi: "TODO"
+
